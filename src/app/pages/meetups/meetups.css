@@ -1,0 +1,97 @@
+.meetups-section {
+  padding: 60px 20px;
+  background: #f7fafc;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  color: #214d30;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: #555;
+  font-size: 1rem;
+  max-width: 750px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.event-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+
+.event-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.event-details {
+  padding: 20px;
+}
+
+.event-details h3 {
+  font-size: 1.3rem;
+  color: #2d2d2d;
+  margin-bottom: 5px;
+}
+
+.location {
+  color: #1f6e3b;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.register-btn {
+  background: #1f6e3b;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.register-btn:hover {
+  background: #184f2a;
+}
+
+.registered {
+  background: #3bb54a;
+  cursor: pointer;
+}
+
+.registered:hover {
+  background: #e74c3c;
+  color: white;
+}

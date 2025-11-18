@@ -1,0 +1,90 @@
+<section class="travel-learn-section">
+  <div class="hero-section">
+    <div class="hero-content">
+      <h1>Travel & Learn</h1>
+      <p>Discover the transformative journeys of volunteers who've made a difference in Himachal Pradesh</p>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">{{ achievements.totalVolunteers }}+</span>
+          <span class="stat-label">Volunteers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">{{ achievements.projectsCompleted }}+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">{{ achievements.communitiesHelped }}+</span>
+          <span class="stat-label">Communities</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">{{ achievements.treesPlanted }}+</span>
+          <span class="stat-label">Trees Planted</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="skills-section">
+    <div class="section-header">
+      <h2>Skills & Experiences You'll Gain</h2>
+      <p>Every volunteer journey is a learning adventure. Here's what our community has discovered:</p>
+    </div>
+    
+    <div class="skills-grid">
+      <div class="skill-card" *ngFor="let skill of skills">
+        <div class="skill-icon">{{ skill.icon }}</div>
+        <h3>{{ skill.name }}</h3>
+        <p>{{ skill.description }}</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="past-events-section">
+    <div class="section-header">
+      <h2>Stories from the Field</h2>
+      <p>Real experiences from volunteers who've made lasting impacts across Himachal Pradesh</p>
+    </div>
+
+    <div class="events-timeline">
+      <div class="event-story" *ngFor="let event of pastEvents; let i = index" [class.reverse]="i % 2 === 1">
+        <div class="event-image">
+          <img [src]="event.image" [alt]="event.title">
+          <div class="event-date">{{ event.title.split(' - ')[1] }}</div>
+        </div>
+        
+        <div class="event-content">
+          <h3>{{ event.title.split(' - ')[0] }}</h3> 
+          <p class="location">📍 {{ event.location }}</p>
+          <p class="description">{{ event.description }}</p>
+          
+          <div class="impact-stats">
+            <div class="impact-item">
+              <span class="impact-number">{{ event.volunteers }}</span>
+              <span class="impact-label">Volunteers</span>
+            </div>
+            <div class="impact-detail">
+              <strong>Impact:</strong> {{ event.impact }}
+            </div>
+          </div>
+
+          <div class="testimonial">
+            <blockquote>"{{ event.testimonial }}"</blockquote>
+            <cite>— {{ event.volunteerName }}, {{ event.volunteerLocation }}</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta-section">
+    <div class="cta-content">
+      <h2>Ready to Start Your Journey?</h2>
+      <p>Join thousands of volunteers who've discovered the joy of meaningful travel through service</p>
+      <div class="cta-buttons">
+        <button class="cta-btn primary" routerLink="/meetups">View Upcoming Events</button>
+        <button class="cta-btn secondary" routerLink="/register">Join Our Community</button>
+      </div>
+    </div>
+  </div>
+</section>

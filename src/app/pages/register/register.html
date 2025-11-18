@@ -1,0 +1,206 @@
+<div class="register-page">
+  <div class="register-container">
+    <div class="register-brand">
+      <div class="brand-content">
+        <div class="logo">
+          <h1>kind-connect</h1>
+          <div class="logo-icon">🌟</div>
+        </div>
+        <h2>Start Your Journey</h2>
+        <p>Create your volunteer profile and become part of a community that's making a real difference in Himachal Pradesh's beautiful mountains.</p>
+        
+        <div class="journey-steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Create Profile</h4>
+              <p>Tell us about yourself and your interests</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Choose Projects</h4>
+              <p>Find volunteer opportunities that match your passion</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Make Impact</h4>
+              <p>Join events and create lasting positive change</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-badges">
+          <div class="badge">
+            <span class="badge-icon">🌱</span>
+            <span>Eco-Friendly</span>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">🤝</span>
+            <span>Community-Driven</span>
+          </div>
+          <div class="badge">
+            <span class="badge-icon">🏔️</span>
+            <span>Adventure-Based</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="register-form-section">
+      <div class="form-container">
+        <div class="form-header">
+          <h3>Create Your Volunteer Profile</h3>
+          <p>Join thousands of changemakers making a difference in Himachal Pradesh</p>
+        </div>
+
+        <form (submit)="registerUser(); $event.preventDefault()" class="register-form">
+          <div class="form-row">
+            <div class="input-group">
+              <label for="name">Full Name *</label>
+              <div class="input-wrapper">
+                <span class="input-icon">👤</span>
+                <input 
+                  type="text" 
+                  id="name"
+                  [(ngModel)]="name" 
+                  name="name" 
+                  placeholder="Enter your full name"
+                  required
+                  class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group">
+              <label for="email">Email Address *</label>
+              <div class="input-wrapper">
+                <span class="input-icon">📧</span>
+                <input 
+                  type="email" 
+                  id="email"
+                  [(ngModel)]="email" 
+                  name="email" 
+                  placeholder="Enter your email"
+                  required
+                  class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group half">
+              <label for="phone">Phone Number</label>
+              <div class="input-wrapper">
+                <span class="input-icon">📱</span>
+                <input 
+                  type="tel" 
+                  id="phone"
+                  [(ngModel)]="phone" 
+                  name="phone" 
+                  placeholder="+91 99999 99999"
+                  class="form-input">
+              </div>
+            </div>
+            <div class="input-group half">
+              <label for="location">Your Location</label>
+              <div class="input-wrapper">
+                <span class="input-icon">📍</span>
+                <input 
+                  type="text" 
+                  id="location"
+                  [(ngModel)]="location" 
+                  name="location" 
+                  placeholder="City, Country"
+                  class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group">
+              <label for="interests">Volunteer Interests</label>
+              <div class="input-wrapper">
+                <span class="input-icon">❤️</span>
+                <input 
+                  type="text" 
+                  id="interests"
+                  [(ngModel)]="interests" 
+                  name="interests" 
+                  placeholder="e.g., Environment, Education, Culture..."
+                  class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="input-group half">
+              <label for="password">Password *</label>
+              <div class="input-wrapper">
+                <span class="input-icon">🔒</span>
+                <input 
+                  type="password" 
+                  id="password"
+                  [(ngModel)]="password" 
+                  name="password" 
+                  placeholder="Create a strong password"
+                  required
+                  class="form-input">
+              </div>
+            </div>
+            <div class="input-group half">
+              <label for="confirmPassword">Confirm Password *</label>
+              <div class="input-wrapper">
+                <span class="input-icon">🔒</span>
+                <input 
+                  type="password" 
+                  id="confirmPassword"
+                  [(ngModel)]="confirmPassword" 
+                  name="confirmPassword" 
+                  placeholder="Confirm your password"
+                  required
+                  class="form-input">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="checkbox-container">
+              <input type="checkbox" required>
+              <span class="checkmark"></span>
+              I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="register-btn">
+            <span>Create My Profile</span>
+            <span class="btn-icon">✨</span>
+          </button>
+
+          <div class="divider">
+            <span>or</span>
+          </div>
+
+          <div class="social-register">
+            <button type="button" class="social-btn google">
+              <span class="social-icon">G</span>
+              Sign up with Google
+            </button>
+            <button type="button" class="social-btn facebook">
+              <span class="social-icon">f</span>
+              Sign up with Facebook
+            </button>
+          </div>
+
+          <div class="login-link">
+            <p>Already have an account? <a routerLink="/login">Sign In Here</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
